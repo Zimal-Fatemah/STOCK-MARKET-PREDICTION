@@ -1,6 +1,6 @@
 # 📈 Stock Market Prediction — LSTM
 
-A professional-grade, interactive stock price prediction web app built with **LSTM (Long Short-Term Memory)** neural networks and deployed via **Streamlit**.
+A professional-grade, interactive stock price prediction web app built with **LSTM (Long Short-Term Memory)** neural networks and deployed via **Streamlit**. Built this project as my final project for the semester.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16%2B-orange?logo=tensorflow)
@@ -8,23 +8,27 @@ A professional-grade, interactive stock price prediction web app built with **LS
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
+## Demo
+<img width="1894" height="936" alt="image" src="https://github.com/user-attachments/assets/5142176c-8e54-47b4-8737-ee079b7abb6e" />
+## Predictions
+<img width="1903" height="880" alt="image" src="https://github.com/user-attachments/assets/46daf77e-7b8d-4ef3-bc48-68a485a02e23" />
 
-## 🚀 Features
+## Features
 
 | Feature | Details |
 |---|---|
-| 📊 **Interactive Technical Chart** | Candlestick chart with MA20, MA50, MA200, Bollinger Bands, RSI, MACD |
-| 🤖 **LSTM Model** | 2-layer LSTM with Dropout, Early Stopping, and train/test split |
-| 📐 **Model Metrics** | RMSE, MAE, MAPE, and Direction Accuracy on the test set |
-| 🔮 **Future Forecasting** | Predict up to 90 business days into the future |
-| ⚙️ **Configurable Hyperparameters** | Look-back window, LSTM units, dropout, epochs, batch size |
-| 🏢 **Company Info** | Real-time KPIs: latest close, 52-week high/low, market cap, sector |
-| 📋 **Raw Data Table** | View last 50 rows of enriched DataFrame |
-| 🌓 **Dark Theme UI** | Professional Plotly dark theme throughout |
+| **Interactive Technical Chart** | Candlestick chart with MA20, MA50, MA200, Bollinger Bands, RSI, MACD |
+| **LSTM Model** | 2-layer LSTM with Dropout, Early Stopping, and train/test split |
+| **Model Metrics** | RMSE, MAE, MAPE, and Direction Accuracy on the test set |
+| **Future Forecasting** | Predict up to 90 business days into the future |
+| **Configurable Hyperparameters** | Look-back window, LSTM units, dropout, epochs, batch size |
+| **Company Info** | Real-time KPIs: latest close, 52-week high/low, market cap, sector |
+| **Raw Data Table** | View last 50 rows of enriched DataFrame |
+| **Dark Theme UI** | Professional Plotly dark theme throughout |
 
 ---
 
-## 🖥️ Demo
+##  Demo
 
 ```
 Ticker:     AAPL / MSFT / TSLA / NVDA / any Yahoo Finance symbol
@@ -34,7 +38,7 @@ Forecast:   Up to 90 days ahead
 
 ---
 
-## 🛠️ Installation
+##  Installation
 
 ### 1. Clone the repository
 
@@ -81,7 +85,7 @@ stock-market-prediction/
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 ```
 Input → LSTM(units, return_sequences=True)
@@ -98,7 +102,7 @@ Callbacks: EarlyStopping (patience=8, restore_best_weights=True)
 
 ---
 
-## 📊 Technical Indicators
+##  Technical Indicators
 
 | Indicator | Period |
 |---|---|
@@ -109,7 +113,7 @@ Callbacks: EarlyStopping (patience=8, restore_best_weights=True)
 
 ---
 
-## ⚙️ Hyperparameters (Sidebar)
+##  Hyperparameters (Sidebar)
 
 | Parameter | Default | Range |
 |---|---|---|
@@ -123,7 +127,7 @@ Callbacks: EarlyStopping (patience=8, restore_best_weights=True)
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 > This project is for **educational purposes only**. Stock market predictions are inherently uncertain and should **not** be used as financial advice. Always consult a licensed financial advisor before making investment decisions.
 
@@ -135,7 +139,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ---
 
-## 🙌 Acknowledgements
+## Acknowledgements
 
 - [yfinance](https://github.com/ranaroussi/yfinance) — Yahoo Finance market data
 - [TensorFlow / Keras](https://www.tensorflow.org/) — Deep learning framework
