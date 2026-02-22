@@ -10,7 +10,7 @@ A professional-grade, interactive stock price prediction web app built with **LS
 ---
 ## Demo
 <img width="1894" height="936" alt="image" src="https://github.com/user-attachments/assets/5142176c-8e54-47b4-8737-ee079b7abb6e" />
-## Predictions
+
 <img width="1903" height="880" alt="image" src="https://github.com/user-attachments/assets/46daf77e-7b8d-4ef3-bc48-68a485a02e23" />
 
 ## Features
